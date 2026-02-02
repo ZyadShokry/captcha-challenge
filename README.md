@@ -78,7 +78,3 @@ Check this Google Colab notebook for generating more complex types of CAPTCHAs
 Contributions welcome. Open an issue or submit a pull request with a clear description of the change.
 
 ---
-
-## License
-
-MIT — see LICENSE (add one if needed)
